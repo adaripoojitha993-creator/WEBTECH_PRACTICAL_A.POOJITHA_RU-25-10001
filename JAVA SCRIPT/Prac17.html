@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice on Java Script</title>
+</head>
+<body>
+    <h1>Find the average marks of the entire class..</h1>
+    <script>
+        let marks = [85,97,44,37,76,60];
+        let sum = 0;
+        for (let value of marks ) {
+             document.write(value);
+             sum = sum + value;
+        }
+        let avg = sum / marks.length;
+        document.write(`avg marks of the class = ${avg} `);
+    </script>
+</body>
+</html>
+<!-- 
+Output =
+Find the average marks of the entire class..
+85 97 44 37 76 60 avg marks of the class = 66.5 -->

@@ -1,0 +1,33 @@
+h1 {
+    color: blanchedalmond;
+    background-color: plum;
+    text-align: center;
+    border: 25px dotted black;
+}
+ 
+#One {
+     height: 100px;
+     width: 100px;
+     border: solid;
+     border-radius: 50px;
+     background: red
+     
+
+}
+
+
+#two {
+    height: 100px;
+    width: 100px;
+     border: solid;
+    border-radius: 50px;
+    background: yellow;
+}
+
+#three {
+    height: 100px;
+     width: 100px;
+      border: solid;
+     border-radius: 50px;
+     background: green;
+}

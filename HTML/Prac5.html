@@ -1,0 +1,29 @@
+<!DOCTYPE html>  
+
+<html>  
+
+<head><title>Pattern Validation</title></head>  
+
+<body>  
+
+    <form>  
+
+        <label for="erpid">ERP ID (10001 format):</label>  
+
+        <input type="text" id="erpid" name="erp_id" pattern="[0-9]{5}" title="ERP ID must be 5 digits" required>  
+
+        <p>A.Poojitha (Section C): Input only accepts 5 digits.</p>  
+
+        <button type="submit">Test Pattern</button>  
+
+    </form>  
+
+</body>  
+
+</html>   
+
+<!-- Output = 
+ERP ID (10001 format): 
+A.Poojitha (Section C): Input only accepts 5 digits.
+
+Test Pattern -->

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Grades Of Student</h1>
+    <script>
+       let score = prompt("Enter the Marks :");
+       if (score >= 80  && score <= 100) {
+        grade =  "A";
+       } else if (score >= 70  && score <= 89) {
+         grade =  "B";
+       } else if (score >= 60  && score <= 69) {
+         grade =  "C";
+        } else if(score >= 50  && score <= 59) {
+         grade =  "D";
+        } else if (score >= 0  && score <= 49) {
+          grade =  "F";
+        }
+        document.write("According to your score, your grade was :",grade);
+
+    </script>
+</body>
+</html>
+
+<!-- Output =
+Grades Of Student
+According to your score, your grade was :A -->
